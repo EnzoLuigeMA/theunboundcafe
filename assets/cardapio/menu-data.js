@@ -12,7 +12,7 @@
  * - Items with a photo also have `photo` (file name in /assets/menu, without
  *   "-720.webp"), `size` (pixels of the 720 file), `focus` (which part of the
  *   photo stays visible, as CSS object-position) and `alt` (photo description).
- *   `wide: true` shows a landscape photo. `tag` adds a small seasonal label.
+ *   `tag` adds a small seasonal label.
  * - Remove the `photo` line and the item becomes a text-only row.
  */
 window.UNBOUND_MENU = [
@@ -221,10 +221,9 @@ window.UNBOUND_MENU = [
         detail: 'Cheesecake de Coco',
         en: 'A smooth and creamy cheesecake with the delicate, tropical sweetness of coconut in every bite. A light and comforting dessert, perfect alongside your coffee.',
         pt: 'Um cheesecake cremoso e aveludado, com a doçura delicada e tropical do coco em cada mordida. Uma sobremesa leve e reconfortante, perfeita para acompanhar o seu café.',
-        photo: 'cheesecake-coco',
-        size: [720, 405],
-        focus: '50% 62%',
-        wide: true,
+        photo: 'cheesecake-coco-p',
+        size: [720, 960],
+        focus: '50% 60%',
         alt: {
           en: 'Coconut cheesecake with shredded coconut on a sage plate, on a round wooden table',
           pt: 'Cheesecake de coco com coco ralado em prato verde-claro, sobre mesa redonda de madeira'
