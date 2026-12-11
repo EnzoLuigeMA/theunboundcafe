@@ -263,7 +263,14 @@ window.UNBOUND_MENU = [
         price: 'R$ 7,00',
         detail: 'Bolinhos de Chuva — Porção com 6 unidades',
         en: 'A nostalgic taste of childhood with a pastry-chef touch. Golden, fluffy Brazilian fritters studded with sweet banana pieces, dusted with cinnamon sugar and served with a side of creamy dulce de leche (doce de leite) dipping sauce.',
-        pt: 'A afetividade da infância com um toque de confeitaria. Bolinhos dourados e macios, enriquecidos com pedacinhos de banana madura. Polvilhados com açúcar e canela, e acompanhados por um potinho de calda artesanal de doce de leite cremoso.'
+        pt: 'A afetividade da infância com um toque de confeitaria. Bolinhos dourados e macios, enriquecidos com pedacinhos de banana madura. Polvilhados com açúcar e canela, e acompanhados por um potinho de calda artesanal de doce de leite cremoso.',
+        photo: 'raindrop-beignets',
+        size: [720, 960],
+        focus: '55% 74%',
+        alt: {
+          en: 'Cinnamon-sugar Brazilian fritters in a white ramekin next to a cup of dulce de leche with The Unbound House label',
+          pt: 'Bolinhos de chuva com açúcar e canela num ramequim branco, ao lado do potinho de doce de leite com o selo The Unbound House'
+        }
       }
     ],
     note: {
