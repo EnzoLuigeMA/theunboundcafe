@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1014649747721914');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1014649747721914&ev=PageView&noscript=1"/></noscript>
+    <!-- End Meta Pixel Code -->
+    <!-- Meta Pixel + CAPI deduplication (fires PageView) -->
+    <script src="/meta-capi.js" defer></script>
+    <title>Cardápio — The Unbound House Café</title>
+    <meta name="description" content="Cardápio do The Unbound House Café, em Cabo Frio: cafés especiais quentes e gelados, doces da casa, sanduíches e focaccias de longa fermentação.">
+    <meta name="theme-color" content="#353a2c">
+    <meta property="og:title" content="Cardápio — The Unbound House Café">
+    <meta property="og:description" content="Cafés especiais, doces da casa e focaccias de longa fermentação. Cabo Frio, RJ.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23353a2c'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='38' fill='%23f5edd9'%3EU%3C/text%3E%3C/svg%3E">
+    <script>document.documentElement.className += ' js';</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/cardapio/cardapio.css">
+    <script src="/assets/cardapio/menu-data.js" defer></script>
+    <script src="/assets/cardapio/cardapio.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#menu" data-en="Skip to the menu" data-pt="Pular para o cardápio">Pular para o cardápio</a>
+
+    <!-- Opening: the typographic lockup assembles, then the curtain lifts. -->
+    <div class="intro" id="intro" aria-hidden="true">
+        <div class="grain"></div>
+        <div class="lockup lockup--intro">
+            <span class="lockup__the">The</span>
+            <span class="lockup__title">Unbound House</span>
+            <span class="lockup__cafe"><i class="lockup__rule lockup__rule--l"></i><span class="lockup__cafe-text">Café</span><i class="lockup__rule lockup__rule--r"></i></span>
+            <span class="lockup__by">By Dox</span>
+        </div>
+    </div>
+
+    <div class="grain grain--page" aria-hidden="true"></div>
+
+    <header class="topbar" id="topbar">
+        <div class="topbar__row">
+            <a class="brand" href="/" aria-label="The Unbound House Café — início" data-en-label="The Unbound House Café — home" data-pt-label="The Unbound House Café — início">
+                <span class="brand__name">Unbound House</span>
+                <span class="brand__cafe">Café</span>
+            </a>
+            <div class="lang" role="group" aria-label="Idioma" data-en-label="Language" data-pt-label="Idioma">
+                <button type="button" class="lang__btn" data-lang="pt" aria-pressed="true" aria-label="Português">PT</button>
+                <span class="lang__sep" aria-hidden="true"></span>
+                <button type="button" class="lang__btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            </div>
+        </div>
+        <nav class="chips" id="chips" aria-label="Seções do cardápio" data-en-label="Menu sections" data-pt-label="Seções do cardápio" hidden></nav>
+    </header>
+
+    <main id="menu">
+        <div class="hero">
+            <p class="hero__eyebrow"><span>Cabo Frio, RJ</span></p>
+            <h1 class="hero__title" data-en="Our Menu" data-pt="Cardápio">Cardápio</h1>
+            <p class="hero__tagline" data-en="Where Freedom Finds Its Voice" data-pt="Onde a liberdade encontra sua voz">Onde a liberdade encontra sua voz</p>
+        </div>
+
+        <div id="menu-root">
+            <!-- Replaced by assets/cardapio/cardapio.js. Stays visible if scripts fail. -->
+            <p class="fallback">
+                <a href="/menu">Ver o cardápio completo&ensp;·&ensp;View the full menu</a>
+            </p>
+        </div>
+        <noscript>
+            <p class="fallback"><a href="/menu">Ver o cardápio completo&ensp;·&ensp;View the full menu</a></p>
+        </noscript>
+    </main>
+
+    <footer class="footer">
+        <div class="lockup lockup--footer" role="img" aria-label="The Unbound House Café — By Dox">
+            <span class="lockup__the" aria-hidden="true">The</span>
+            <span class="lockup__title" aria-hidden="true">Unbound House</span>
+            <span class="lockup__cafe" aria-hidden="true"><i class="lockup__rule"></i><span class="lockup__cafe-text">Café</span><i class="lockup__rule"></i></span>
+            <span class="lockup__by" aria-hidden="true">By Dox</span>
+        </div>
+
+        <section class="hours" aria-labelledby="hours-title">
+            <h2 class="hours__title" id="hours-title" data-en="Hours" data-pt="Horários">Horários</h2>
+            <dl class="hours__list">
+                <div class="hours__row">
+                    <dt data-en="Monday to Friday" data-pt="Segunda a sexta">Segunda a sexta</dt>
+                    <dd data-en="1 PM — 9 PM" data-pt="13h — 21h">13h — 21h</dd>
+                </div>
+                <div class="hours__row">
+                    <dt data-en="Saturday" data-pt="Sábado">Sábado</dt>
+                    <dd data-en="8 AM — 12 PM" data-pt="8h — 12h">8h — 12h</dd>
+                </div>
+                <div class="hours__row">
+                    <dt data-en="Sunday" data-pt="Domingo">Domingo</dt>
+                    <dd data-en="Closed" data-pt="Fechado">Fechado</dd>
+                </div>
+            </dl>
+        </section>
+
+        <ul class="footer__links">
+            <li><a href="https://www.ifood.com.br/delivery/cabo-frio-rj/the-unbound-house-cafe-braga/8ad1e324-9122-4fd1-9d61-2e5fa0b2e7d0" target="_blank" rel="noopener" data-track-event="InitiateCheckout" data-track-content="iFood Delivery" data-en="Order on iFood" data-pt="Pedir pelo iFood">Pedir pelo iFood</a></li>
+            <li><a href="https://share.google/kTyertiplPa8h95lm" target="_blank" rel="noopener" data-track-event="FindLocation" data-en="Get directions" data-pt="Como chegar">Como chegar</a></li>
+            <li><a href="/" data-en="Home" data-pt="Página inicial">Página inicial</a></li>
+        </ul>
+
+        <p class="footer__place">Cabo Frio — Rio de Janeiro</p>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada" data-en-label="Enlarged photo" data-pt-label="Foto ampliada">
+        <figure class="lightbox__figure">
+            <img class="lightbox__img" alt="">
+            <figcaption class="lightbox__caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox__close" aria-label="Fechar" data-en-label="Close" data-pt-label="Fechar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        </button>
+    </dialog>
+</body>
+</html>
