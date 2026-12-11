@@ -5,6 +5,8 @@
 .room--sweets { --room-bg: var(--cream); --room-ink: var(--deep); --room-dim: var(--ink-soft); --room-line: rgba(42, 46, 34, 0.2); --room-accent: #7a5530; }
 .room--savory { --room-bg: var(--leather); --room-dim: #efd6c2; --room-line: rgba(245, 237, 217, 0.24); --room-accent: #f3cfa0; }
 .room--focaccia { --room-bg: var(--olive); }
+/* the sweets chapter card is dark (photo): keep its accent light; the brown accent is for the cream body only */
+.room--sweets .chapter { --room-accent: var(--gold); }
 
 /* ---------- chapter card ---------- */
 .chapter { position: sticky; top: 0; z-index: 0; height: 100vh; height: 100svh; overflow: hidden; color: var(--cream-l); background: #14160f; }
@@ -125,7 +127,8 @@
 
 /* ---------- dishes (photo cards) ---------- */
 .stack { margin: 30px calc(10px - var(--pad)) 0; }
-.dish { position: sticky; top: calc(var(--bar) + 10px); height: 74vh; height: min(74svh, 660px); margin-bottom: 14px; }
+.dish { position: sticky; top: calc(var(--bar) + 10px); height: 74vh; height: min(74svh, 660px); }
+.dish + .dish { margin-top: 14px; }
 .dish__card { position: relative; height: 100%; border-radius: 22px; overflow: hidden; isolation: isolate; background: #191c13; color: var(--cream-l); transform-origin: 50% 0; box-shadow: 0 -10px 30px rgba(20, 22, 15, 0.28); }
 .dish__veil { position: absolute; inset: 0; z-index: 6; background: #0b0d08; opacity: 0; pointer-events: none; }
 .dish.is-buried .dish__card { visibility: hidden; }

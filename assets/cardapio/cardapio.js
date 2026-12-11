@@ -443,7 +443,8 @@
       var first = s.entries[0].el;
       var slot = first.offsetHeight + STACK_GAP;
       var k = Math.floor((barHeight() + 8 - s.list.getBoundingClientRect().top) / slot);   // index of the card on top
-      for (var i = 0; i < s.entries.length; i++) s.entries[i].el.classList.toggle('is-buried', i < k);
+      var last = s.entries.length - 1;                 // the last card is never covered, so it never stops painting
+      for (var i = 0; i < s.entries.length; i++) s.entries[i].el.classList.toggle('is-buried', i < k && i < last);
     }
 
     function update() {

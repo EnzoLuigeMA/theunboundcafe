@@ -55,11 +55,6 @@
   var list = doc.getElementById('index-list');
   var chips = doc.getElementById('index-chips');
 
-  function shortDetail(item) {
-    if (!item.detail) return '';
-    return typeof item.detail === 'string' ? item.detail : item.detail[UB.lang];
-  }
-
   if (index && list && chips && supportsDialog) {
     UB.sections.forEach(function (s, i) {
       var chip = h('button', 'chip');
@@ -80,8 +75,8 @@
         b.type = 'button';
         b.appendChild(h('b', '', entry.item.name));
         b.appendChild(h('span', '', entry.item.price));
-        var d = shortDetail(entry.item);
-        if (d) b.appendChild(h('small', '', d));
+        var d = entry.item.detail;                      // text, or { en, pt } that follows the language toggle
+        if (d) b.appendChild(typeof d === 'string' ? h('small', '', d) : pair(h('small'), d.en, d.pt));
         b.addEventListener('click', function () {
           closeDialog(index);
           UB.goTo(entry);
@@ -140,7 +135,7 @@
     if (!active) return;
     var i = photoItems.indexOf(active);
     var next = photoItems[(i + dir + photoItems.length) % photoItems.length];
-    sheet.classList.add('is-swapping');
+    sheet.classList.add('is-swapping', 'is-stepped');
     setTimeout(function () {
       fill(next);
       sheet.classList.remove('is-swapping');
@@ -163,6 +158,7 @@
     if (!opener) return;
     var entry = UB.items[parseInt(opener.getAttribute('data-open'), 10)];
     if (!entry) return;
+    sheet.classList.remove('is-stepped');
     fill(entry);
     openDialog(sheet);
   });

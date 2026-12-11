@@ -113,7 +113,7 @@ html:not(.js) .intro { display: none; }
 .intro.is-voiced .intro__voice { opacity: 0.95; }
 .intro.is-voiced .intro__skip { opacity: 0.6; }
 .intro.is-lit .intro__voice, .intro.is-lit .intro__skip { color: var(--ink-soft); }
-.intro.is-leaving .intro__voice, .intro.is-leaving .intro__skip, .intro--short .intro__voice, .intro--short .intro__skip { opacity: 0; transition-duration: 0.25s; }
+.intro.is-leaving .intro__voice, .intro.is-leaving .intro__skip, .intro.intro--short .intro__voice, .intro.intro--short .intro__skip { opacity: 0; transition-duration: 0.25s; }
 
 .intro--live .intro__the { opacity: 0; }
 .intro--live.is-risen .intro__the { opacity: 0.78; transition: opacity 0.7s ease 0.2s; }
@@ -361,7 +361,8 @@ dialog.is-open::backdrop { background: rgba(12, 14, 9, 0.66); }
 .sheet.is-open .sheet__body > * { opacity: 1; transform: none; transition-delay: calc(var(--n, 0) * 70ms + 380ms); }
 .sheet__body > :nth-child(2) { --n: 1; } .sheet__body > :nth-child(3) { --n: 2; } .sheet__body > :nth-child(4) { --n: 3; }
 .sheet__body > :nth-child(5) { --n: 4; } .sheet__body > :nth-child(6) { --n: 5; }
-.sheet.is-swapping .sheet__body > *, .sheet.is-swapping .sheet__img { opacity: 0; transition-duration: 0.2s; transition-delay: 0s; }
+.sheet.is-open.is-stepped .sheet__body > * { transition-delay: calc(var(--n, 0) * 35ms); }
+.sheet.is-swapping .sheet__body > *, .sheet.is-swapping .sheet__img, .sheet.is-open.is-swapping .sheet__body > * { opacity: 0; transition-duration: 0.2s; transition-delay: 0s; }
 
 /* ---------- desktop ---------- */
 @media (min-width: 960px) {

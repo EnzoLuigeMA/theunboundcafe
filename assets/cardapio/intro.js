@@ -257,7 +257,10 @@
   if (isShort) el.classList.add('intro--short');
 
   var fontsReady = false;
-  function fontsOk() { fontsReady = true; }
+  function fontsOk() {
+    fontsReady = true;
+    try { cafeBox = cafe.getBoundingClientRect(); lineY = cafeBox.top + cafeBox.height / 2; } catch (e) { /* keep the first measure */ }
+  }
   try {
     if (doc.fonts && doc.fonts.load) {
       Promise.all([doc.fonts.load('700 40px "Playfair Display"'), doc.fonts.load('italic 400 20px "Playfair Display"')]).then(fontsOk, fontsOk);
