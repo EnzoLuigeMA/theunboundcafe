@@ -1,9 +1,10 @@
 {
   "rewrites": [
+    { "source": "/bio", "destination": "/bio.html" },
     { "source": "/our-story", "destination": "/story.html" },
     { "source": "/menu", "destination": "/menu.html" },
     { "source": "/unbound", "destination": "/experience.html" },
-    { "source": "/cardapio", "destination": "/cardapio.html" },
-    { "source": "/qr", "destination": "/cardapio.html" }
+    { "source": "/cardapio", "destination": "/index.html" },
+    { "source": "/qr", "destination": "/index.html" }
   ]
 }
